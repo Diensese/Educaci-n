@@ -1,8 +1,8 @@
 :root{--guide-ink:#18394d;--guide-muted:#526a78}
 body.guide--infarct{--guide-accent:#c83d49;--guide-tint:#ffedef}
-body.guide--bypass{--guide-accent:#18759a;--guide-tint:#eaf5fb}
+body.guide--bypass{--guide-accent:#247449;--guide-tint:#e9f5eb}
 body.guide--pacemaker{--guide-accent:#7047a8;--guide-tint:#f2ecfb;--teal:#7047a8;--mint:#f2ecfb}
-body.guide--insulin{--guide-accent:#a25d0b;--guide-tint:#fff3df}
+body.guide--insulin{--guide-accent:#88600a;--guide-tint:#fff6d5;--guide-progress:#e3b326}
 .guide-header,.guide-header *{box-sizing:border-box}
 .guide-header{width:min(1060px,calc(100% - 36px));max-width:none;margin:0 auto 20px;padding:18px 0 20px;background:transparent;color:var(--guide-ink);text-align:left;border-bottom:3px solid var(--guide-accent);position:static;backdrop-filter:none}
 .guide-top{display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -26,3 +26,11 @@ body[class*="guide--"] footer a{color:var(--guide-accent)}
 .guide-return{margin:12px 0 18px}
 @media(max-width:700px){.guide-header{padding:14px 0 16px}.guide-top{flex-direction:column;align-items:stretch;gap:14px}.guide-brand{gap:12px}.guide-logo{width:125px;max-width:32vw}.guide-brand-copy strong{font-size:.9375rem}.guide-brand-copy span{font-size:.875rem}.guide-top .guide-back{align-self:flex-start}.guide-intro{padding:20px}.guide-topic{margin-top:14px}}
 @media(prefers-reduced-motion:reduce){.guide-header *{scroll-behavior:auto}}
+
+/* Shared topic navigation and reading progress */
+body[class*="guide--"]{padding-top:8px;--guide-progress:var(--guide-accent)}body.guide--insulin{--guide-progress:#e3b326}
+body[class*="guide--"] .guide-header.guide-header{width:min(1060px,calc(100% - 36px));max-width:none;margin:0 auto 20px;padding:18px 0 20px;background:transparent;color:var(--guide-ink);text-align:left;border-bottom:3px solid var(--guide-accent);position:static}
+body[class*="guide--"] #scrolltrack{position:fixed;top:0;left:0;right:0;width:100%;height:8px;background:#dce6ec;z-index:9999;pointer-events:none}body[class*="guide--"] #scrollbar{height:100%;width:0;background:var(--guide-progress)}
+body[class*="guide--"] main section:not(.alert):not(.urgent) h2{color:var(--guide-accent)}
+body[class*="guide--"] .guide-top a.guide-brand{color:var(--guide-ink)}body[class*="guide--"] .guide-top a.guide-back{color:var(--guide-accent)}
+@media(max-width:700px){body[class*="guide--"] .guide-header.guide-header{padding:14px 0 16px}}
